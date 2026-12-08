@@ -2,12 +2,14 @@
 
 Shared ESLint 9 Flat configuration for TypeScript projects.
 
+Requires ESLint 9.38 or newer (ESLint 10 is not supported yet: `eslint-plugin-import` has no release for it) and Node.js 20.10 or newer.
+
 ## Installation
 
 To use this configuration in your project, install the required dependencies:
 
 ```bash
-npm install --save-dev @uvarovag/eslint-config-ts eslint@^9.20.1
+npm install --save-dev @uvarovag/eslint-config-ts eslint@^9.38.0
 ```
 
 ## Usage
@@ -65,7 +67,6 @@ prettier --write '**/*.{ts,tsx,js,json,css,html,md}'
     "editor.codeActionsOnSave": {
         "source.fixAll.eslint": "explicit"
     },
-    "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
-    "eslint.experimental.useFlatConfig": true
+    "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"]
 }
 ```
